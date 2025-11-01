@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\SPSS.Blazor.APIServices.props" />
+</Project>

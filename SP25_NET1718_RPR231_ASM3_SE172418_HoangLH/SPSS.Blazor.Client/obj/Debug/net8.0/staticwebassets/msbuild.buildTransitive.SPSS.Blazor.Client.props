@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\SPSS.Blazor.Client.props" />
+</Project>

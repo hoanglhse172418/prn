@@ -1,0 +1,45 @@
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\bin\Debug\net8.0\CosmeticService.deps.json
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\bin\Debug\net8.0\CosmeticService.dll
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\bin\Debug\net8.0\CosmeticService.pdb
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\bin\Debug\net8.0\Cosmestic.Repo.dll
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\bin\Debug\net8.0\Cosmestic.Repo.pdb
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\CosmeticService.csproj.AssemblyReference.cache
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\CosmeticService.GeneratedMSBuildEditorConfig.editorconfig
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\CosmeticService.AssemblyInfoInputs.cache
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\CosmeticService.AssemblyInfo.cs
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\CosmeticService.csproj.CoreCompileInputs.cache
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\Cosmetic.F10845A7.Up2Date
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\CosmeticService.dll
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\refint\CosmeticService.dll
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\CosmeticService.pdb
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\ref\CosmeticService.dll
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\bin\Debug\net8.0\CosmeticService.deps.json
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\bin\Debug\net8.0\CosmeticService.dll
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\bin\Debug\net8.0\CosmeticService.pdb
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\bin\Debug\net8.0\Cosmestic.Repo.dll
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\bin\Debug\net8.0\Cosmestic.Repo.pdb
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\CosmeticService.csproj.AssemblyReference.cache
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\CosmeticService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\CosmeticService.AssemblyInfoInputs.cache
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\CosmeticService.AssemblyInfo.cs
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\CosmeticService.csproj.CoreCompileInputs.cache
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\Cosmetic.F10845A7.Up2Date
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\CosmeticService.dll
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\refint\CosmeticService.dll
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\CosmeticService.pdb
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\CosmeticService\obj\Debug\net8.0\ref\CosmeticService.dll
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\CosmeticService\bin\Debug\net8.0\CosmeticService.deps.json
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\CosmeticService\bin\Debug\net8.0\CosmeticService.dll
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\CosmeticService\bin\Debug\net8.0\CosmeticService.pdb
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\CosmeticService\bin\Debug\net8.0\Cosmestic.Repo.dll
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\CosmeticService\bin\Debug\net8.0\Cosmestic.Repo.pdb
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\CosmeticService\obj\Debug\net8.0\CosmeticService.csproj.AssemblyReference.cache
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\CosmeticService\obj\Debug\net8.0\CosmeticService.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\CosmeticService\obj\Debug\net8.0\CosmeticService.AssemblyInfoInputs.cache
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\CosmeticService\obj\Debug\net8.0\CosmeticService.AssemblyInfo.cs
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\CosmeticService\obj\Debug\net8.0\CosmeticService.csproj.CoreCompileInputs.cache
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\CosmeticService\obj\Debug\net8.0\Cosmetic.F10845A7.Up2Date
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\CosmeticService\obj\Debug\net8.0\CosmeticService.dll
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\CosmeticService\obj\Debug\net8.0\refint\CosmeticService.dll
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\CosmeticService\obj\Debug\net8.0\CosmeticService.pdb
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\CosmeticService\obj\Debug\net8.0\ref\CosmeticService.dll

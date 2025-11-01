@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "OcelotAPIGateway\\OcelotAPIGateway.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Category.Microservices\\Category.Microservices.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Main.Microservices\\Main.Microservices.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

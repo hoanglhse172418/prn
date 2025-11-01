@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Cosmestic.Repo</id>
+    <version>1.0.0</version>
+    <authors>Cosmestic.Repo</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="Microsoft.EntityFrameworkCore" version="8.0.5" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.EntityFrameworkCore.SqlServer" version="8.0.5" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Configuration" version="8.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Configuration.Json" version="8.0.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\bin\Debug\net8.0\Cosmestic.Repo.runtimeconfig.json" target="lib\net8.0\Cosmestic.Repo.runtimeconfig.json" />
+    <file src="D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\bin\Debug\net8.0\Cosmestic.Repo.dll" target="lib\net8.0\Cosmestic.Repo.dll" />
+  </files>
+</package>

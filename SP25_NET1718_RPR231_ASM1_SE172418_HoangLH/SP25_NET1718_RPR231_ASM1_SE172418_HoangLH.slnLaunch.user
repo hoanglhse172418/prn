@@ -1,0 +1,16 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "SCPSS.APIServices\\SCPSS.APIServices.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "SCPSS.MVC\\SCPSS.MVC.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

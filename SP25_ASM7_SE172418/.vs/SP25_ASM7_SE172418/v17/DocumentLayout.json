@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PRN231\\ASM_L\u00CA HUY HOANG\\SP25_ASM7_SE172418\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76F148EB-D159-483C-8659-44B125160280}|OcelotAPIGateway\\OcelotAPIGateway.csproj|d:\\prn231\\asm_l\u00EA huy hoang\\sp25_asm7_se172418\\ocelotapigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{76F148EB-D159-483C-8659-44B125160280}|OcelotAPIGateway\\OcelotAPIGateway.csproj|solutionrelative:ocelotapigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52D5DB95-ABA4-44DA-BA96-331B7850F9CA}|Common.Shared\\Common.Shared.csproj|d:\\prn231\\asm_l\u00EA huy hoang\\sp25_asm7_se172418\\common.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52D5DB95-ABA4-44DA-BA96-331B7850F9CA}|Common.Shared\\Common.Shared.csproj|solutionrelative:common.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B5A7B68-9B13-4080-BA8F-66EA5A59AE23}|BussinessObject.ShareModel\\BussinessObject.ShareModel.csproj|d:\\prn231\\asm_l\u00EA huy hoang\\sp25_asm7_se172418\\bussinessobject.sharemodel\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B5A7B68-9B13-4080-BA8F-66EA5A59AE23}|BussinessObject.ShareModel\\BussinessObject.ShareModel.csproj|solutionrelative:bussinessobject.sharemodel\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "D:\\PRN231\\ASM_L\u00CA HUY HOANG\\SP25_ASM7_SE172418\\OcelotAPIGateway\\ocelot.json",
+              "RelativeDocumentMoniker": "OcelotAPIGateway\\ocelot.json",
+              "ToolTip": "D:\\PRN231\\ASM_L\u00CA HUY HOANG\\SP25_ASM7_SE172418\\OcelotAPIGateway\\ocelot.json",
+              "RelativeToolTip": "OcelotAPIGateway\\ocelot.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-27T01:31:23.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\PRN231\\ASM_L\u00CA HUY HOANG\\SP25_ASM7_SE172418\\Common.Shared\\Class1.cs",
+              "RelativeDocumentMoniker": "Common.Shared\\Class1.cs",
+              "ToolTip": "D:\\PRN231\\ASM_L\u00CA HUY HOANG\\SP25_ASM7_SE172418\\Common.Shared\\Class1.cs",
+              "RelativeToolTip": "Common.Shared\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T01:04:45.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\PRN231\\ASM_L\u00CA HUY HOANG\\SP25_ASM7_SE172418\\BussinessObject.ShareModel\\Class1.cs",
+              "RelativeDocumentMoniker": "BussinessObject.ShareModel\\Class1.cs",
+              "ToolTip": "D:\\PRN231\\ASM_L\u00CA HUY HOANG\\SP25_ASM7_SE172418\\BussinessObject.ShareModel\\Class1.cs",
+              "RelativeToolTip": "BussinessObject.ShareModel\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T01:04:02.449Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

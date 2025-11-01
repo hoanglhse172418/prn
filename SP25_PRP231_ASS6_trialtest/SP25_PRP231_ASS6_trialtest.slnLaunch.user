@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Cosmetics.APIService\\Cosmetics.APIService.csproj",
+        "Action": "StartWithoutDebugging"
+      },
+      {
+        "Path": "Cosmetic.WebApp\\Cosmetic.WebApp.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

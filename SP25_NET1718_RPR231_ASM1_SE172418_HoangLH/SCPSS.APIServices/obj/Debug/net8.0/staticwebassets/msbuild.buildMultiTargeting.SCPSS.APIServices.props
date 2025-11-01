@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\SCPSS.APIServices.props" />
+</Project>

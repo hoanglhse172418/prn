@@ -1,0 +1,42 @@
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\bin\Debug\net8.0\Cosmestic.Repo.deps.json
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\bin\Debug\net8.0\Cosmestic.Repo.runtimeconfig.json
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\bin\Debug\net8.0\Cosmestic.Repo.dll
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\bin\Debug\net8.0\Cosmestic.Repo.pdb
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.csproj.AssemblyReference.cache
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.GeneratedMSBuildEditorConfig.editorconfig
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.AssemblyInfoInputs.cache
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.AssemblyInfo.cs
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.csproj.CoreCompileInputs.cache
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.dll
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\refint\Cosmestic.Repo.dll
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.pdb
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.genruntimeconfig.cache
+D:\8\PRN231\PhiBui\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\ref\Cosmestic.Repo.dll
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\bin\Debug\net8.0\Cosmestic.Repo.deps.json
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\bin\Debug\net8.0\Cosmestic.Repo.runtimeconfig.json
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\bin\Debug\net8.0\Cosmestic.Repo.dll
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\bin\Debug\net8.0\Cosmestic.Repo.pdb
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.csproj.AssemblyReference.cache
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.AssemblyInfoInputs.cache
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.AssemblyInfo.cs
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.csproj.CoreCompileInputs.cache
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.dll
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\refint\Cosmestic.Repo.dll
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.pdb
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.genruntimeconfig.cache
+C:\Users\lhh54\Downloads\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\SP25_PRN231_Ass6_TrialTest__SE173503_PhiBLB\Cosmestic.Repo\obj\Debug\net8.0\ref\Cosmestic.Repo.dll
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\Cosmestic.Repo\bin\Debug\net8.0\Cosmestic.Repo.deps.json
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\Cosmestic.Repo\bin\Debug\net8.0\Cosmestic.Repo.runtimeconfig.json
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\Cosmestic.Repo\bin\Debug\net8.0\Cosmestic.Repo.dll
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\Cosmestic.Repo\bin\Debug\net8.0\Cosmestic.Repo.pdb
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.csproj.AssemblyReference.cache
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.AssemblyInfoInputs.cache
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.AssemblyInfo.cs
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.csproj.CoreCompileInputs.cache
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.dll
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\Cosmestic.Repo\obj\Debug\net8.0\refint\Cosmestic.Repo.dll
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.pdb
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\Cosmestic.Repo\obj\Debug\net8.0\Cosmestic.Repo.genruntimeconfig.cache
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_PRP231_ASS6_trialtest\Cosmestic.Repo\obj\Debug\net8.0\ref\Cosmestic.Repo.dll

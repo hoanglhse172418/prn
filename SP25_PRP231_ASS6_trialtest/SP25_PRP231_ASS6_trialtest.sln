@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35728.132
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cosmestic.Repo", "Cosmestic.Repo\Cosmestic.Repo.csproj", "{F132B214-039D-400B-BCA7-373F39AE238E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CosmeticService", "CosmeticService\CosmeticService.csproj", "{037EC3DF-EE9F-4E50-BF17-AFFE46F02473}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cosmetics.APIService", "Cosmetics.APIService\Cosmetics.APIService.csproj", "{19048302-5BD9-435E-B579-E9913A1B2073}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cosmetic.WebApp", "Cosmetic.WebApp\Cosmetic.WebApp.csproj", "{F0AF36C3-A2AF-43C9-B92E-5299781669D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F132B214-039D-400B-BCA7-373F39AE238E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F132B214-039D-400B-BCA7-373F39AE238E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F132B214-039D-400B-BCA7-373F39AE238E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F132B214-039D-400B-BCA7-373F39AE238E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{037EC3DF-EE9F-4E50-BF17-AFFE46F02473}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{037EC3DF-EE9F-4E50-BF17-AFFE46F02473}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{037EC3DF-EE9F-4E50-BF17-AFFE46F02473}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{037EC3DF-EE9F-4E50-BF17-AFFE46F02473}.Release|Any CPU.Build.0 = Release|Any CPU
+		{19048302-5BD9-435E-B579-E9913A1B2073}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19048302-5BD9-435E-B579-E9913A1B2073}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19048302-5BD9-435E-B579-E9913A1B2073}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19048302-5BD9-435E-B579-E9913A1B2073}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F0AF36C3-A2AF-43C9-B92E-5299781669D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0AF36C3-A2AF-43C9-B92E-5299781669D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0AF36C3-A2AF-43C9-B92E-5299781669D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0AF36C3-A2AF-43C9-B92E-5299781669D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

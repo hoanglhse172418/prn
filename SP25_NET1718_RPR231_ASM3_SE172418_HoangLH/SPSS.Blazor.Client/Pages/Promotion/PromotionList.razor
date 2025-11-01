@@ -1,0 +1,56 @@
+﻿@page "/Promotion/PromotionList"
+@using SPSS.Blazor.Client.Models;
+@inject HttpClient httpClient;
+
+<h3>PromotionList</h3>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>PromotionId</th>
+            <th>PromotionName</th>
+            <th>Description</th>
+            <th>Discount (%)</th>
+            <th>Start Date</th>
+            <th>End Date</th>
+            <th>Active</th>
+            <th>Min Order Value</th>
+            <th>Promotion Code</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var promo in promotion) 
+        {
+            <tr>
+                <td>@promo.PromotionId</td>
+                <td>@promo.PromotionName</td>
+                <td>@promo.Description</td>
+                <td>@promo.DiscountPercentage</td>
+                <td>@promo.StartDate.ToString("yyyy-MM-dd")</td>
+                <td>@promo.EndDate.ToString("yyyy-MM-dd")</td>
+                <td>@(promo.IsActive == true ? "Yes" : "No")</td>
+                <td>@(promo.MinimumOrderValue?.ToString("C") ?? "N/A")</td>
+                <td>@promo.PromotionCode</td>
+                <td>
+                    <a href="/Promotion/PromotionDetail/@promo.PromotionId" class="btn btn-info">Detail</a>
+                    &nbsp;
+                    <a href="/Promotion/PromotionEdit/@promo.PromotionId" class="btn btn-warning">Edit</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+
+@code {
+    private List<Promotion> promotion;
+
+    protected override async Task OnInitializedAsync()
+    {
+        // Simulate asynchronous loading to demonstrate streaming rendering
+        //await Task.Delay(500);
+
+        promotion = await httpClient.GetFromJsonAsync<List<Promotion>>("https://localhost:7068/api/Promotion");
+    }
+
+}

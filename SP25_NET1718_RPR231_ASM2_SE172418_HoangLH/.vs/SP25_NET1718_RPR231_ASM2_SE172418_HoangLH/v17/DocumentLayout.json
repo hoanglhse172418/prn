@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PRN231\\ASM_L\u00CA HUY HOANG\\SP25_NET1718_RPR231_ASM2_SE172418_HoangLH\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4969B2B0-6C31-4EA4-8B92-C954161C61AB}|SCPSS.GRPCService\\SCPSS.GRPCService.csproj|d:\\prn231\\asm_l\u00EA huy hoang\\sp25_net1718_rpr231_asm2_se172418_hoanglh\\scpss.grpcservice\\protos\\greet.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{4969B2B0-6C31-4EA4-8B92-C954161C61AB}|SCPSS.GRPCService\\SCPSS.GRPCService.csproj|solutionrelative:scpss.grpcservice\\protos\\greet.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0319739-05BC-4BBE-828E-D15F0DDA7197}|SCPSS.Client\\SCPSS.Client.csproj|d:\\prn231\\asm_l\u00EA huy hoang\\sp25_net1718_rpr231_asm2_se172418_hoanglh\\scpss.client\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0319739-05BC-4BBE-828E-D15F0DDA7197}|SCPSS.Client\\SCPSS.Client.csproj|solutionrelative:scpss.client\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 492,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "greet.proto",
+              "DocumentMoniker": "D:\\PRN231\\ASM_L\u00CA HUY HOANG\\SP25_NET1718_RPR231_ASM2_SE172418_HoangLH\\SCPSS.GRPCService\\Protos\\greet.proto",
+              "RelativeDocumentMoniker": "SCPSS.GRPCService\\Protos\\greet.proto",
+              "ToolTip": "D:\\PRN231\\ASM_L\u00CA HUY HOANG\\SP25_NET1718_RPR231_ASM2_SE172418_HoangLH\\SCPSS.GRPCService\\Protos\\greet.proto",
+              "RelativeToolTip": "SCPSS.GRPCService\\Protos\\greet.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2025-03-31T01:15:42.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\PRN231\\ASM_L\u00CA HUY HOANG\\SP25_NET1718_RPR231_ASM2_SE172418_HoangLH\\SCPSS.Client\\Class1.cs",
+              "RelativeDocumentMoniker": "SCPSS.Client\\Class1.cs",
+              "ToolTip": "D:\\PRN231\\ASM_L\u00CA HUY HOANG\\SP25_NET1718_RPR231_ASM2_SE172418_HoangLH\\SCPSS.Client\\Class1.cs",
+              "RelativeToolTip": "SCPSS.Client\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-31T01:10:46.939Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

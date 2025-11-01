@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "RnRhpMaWYXKIhOWNDXQh9qSeNgHXzy55HsmISJp4Ock=",
+  "Source": "SCPSS.APIServices",
+  "BasePath": "_content/SCPSS.APIServices",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

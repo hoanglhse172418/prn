@@ -1,0 +1,42 @@
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS_Repository\bin\Debug\net8.0\SCPSS.Repository.deps.json
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS_Repository\bin\Debug\net8.0\SCPSS.Repository.runtimeconfig.json
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS_Repository\bin\Debug\net8.0\SCPSS.Repository.dll
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS_Repository\bin\Debug\net8.0\SCPSS.Repository.pdb
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS_Repository\obj\Debug\net8.0\SCPSS.Repository.csproj.AssemblyReference.cache
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS_Repository\obj\Debug\net8.0\SCPSS.Repository.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS_Repository\obj\Debug\net8.0\SCPSS.Repository.AssemblyInfoInputs.cache
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS_Repository\obj\Debug\net8.0\SCPSS.Repository.AssemblyInfo.cs
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS_Repository\obj\Debug\net8.0\SCPSS.Repository.csproj.CoreCompileInputs.cache
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS_Repository\obj\Debug\net8.0\SCPSS.Repository.dll
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS_Repository\obj\Debug\net8.0\refint\SCPSS.Repository.dll
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS_Repository\obj\Debug\net8.0\SCPSS.Repository.pdb
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS_Repository\obj\Debug\net8.0\SCPSS.Repository.genruntimeconfig.cache
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS_Repository\obj\Debug\net8.0\ref\SCPSS.Repository.dll
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\bin\Debug\net8.0\SCPSS.Repository.deps.json
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\bin\Debug\net8.0\SCPSS.Repository.runtimeconfig.json
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\bin\Debug\net8.0\SCPSS.Repository.dll
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\bin\Debug\net8.0\SCPSS.Repository.pdb
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\SCPSS.Repository.csproj.AssemblyReference.cache
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\SCPSS.Repository.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\SCPSS.Repository.AssemblyInfoInputs.cache
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\SCPSS.Repository.AssemblyInfo.cs
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\SCPSS.Repository.csproj.CoreCompileInputs.cache
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\SCPSS.Repository.dll
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\refint\SCPSS.Repository.dll
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\SCPSS.Repository.pdb
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\SCPSS.Repository.genruntimeconfig.cache
+D:\PRN231\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\ref\SCPSS.Repository.dll
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\bin\Debug\net8.0\SCPSS.Repository.deps.json
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\bin\Debug\net8.0\SCPSS.Repository.runtimeconfig.json
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\bin\Debug\net8.0\SCPSS.Repository.dll
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\bin\Debug\net8.0\SCPSS.Repository.pdb
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\SCPSS.Repository.csproj.AssemblyReference.cache
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\SCPSS.Repository.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\SCPSS.Repository.AssemblyInfoInputs.cache
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\SCPSS.Repository.AssemblyInfo.cs
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\SCPSS.Repository.csproj.CoreCompileInputs.cache
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\SCPSS.Repository.dll
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\refint\SCPSS.Repository.dll
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\SCPSS.Repository.pdb
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\SCPSS.Repository.genruntimeconfig.cache
+D:\PRN231\ASM_LÊ HUY HOANG\SP25_NET1718_RPR231_ASM1_SE172418_HoangLH\SCPSS.Repository\obj\Debug\net8.0\ref\SCPSS.Repository.dll
